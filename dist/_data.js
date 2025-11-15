@@ -9,5 +9,6 @@ const moto = [
     { placa: "33", color: "B", modelo: "P" },
     { placa: "77", color: "A", modelo: "P" },
     { placa: "66", color: "R", modelo: "D" },
+    { placa: "75", color: "R", modelo: "H" },
 ];
 export { auto, moto };
